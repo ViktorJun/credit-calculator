@@ -1,0 +1,42 @@
+@media (max-width: 768px) {
+    .calculator {
+        padding: 24px;
+    }
+
+    .calculator__content {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator__title {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page {
+        padding: 16px;
+    }
+
+    .calculator {
+        padding: 20px;
+        border-radius: var(--radius-md);
+    }
+
+    .calculator__form,
+    .calculator__result {
+        padding: 18px;
+    }
+
+    .calculator__label-row {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .calculator__title {
+        font-size: 26px;
+    }
+
+    .calculator__description {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,26 @@
+:root {
+    color-scheme: light;
+
+    --color-bg: #f3f6fb;
+    --color-surface: #ffffff;
+    --color-surface-muted: #f8fafc;
+
+    --color-text: #172033;
+    --color-text-muted: #667085;
+
+    --color-primary: #2563eb;
+    --color-primary-hover: #1d4ed8;
+    --color-primary-light: #dbeafe;
+
+    --color-border: #d9e2ec;
+    --color-error: #dc2626;
+
+    --shadow-card: 0 24px 60px rgba(15, 23, 42, 0.12);
+
+    --radius-lg: 28px;
+    --radius-md: 18px;
+    --radius-sm: 12px;
+
+    --container-width: 960px;
+    --transition: 0.2s ease;
+}
